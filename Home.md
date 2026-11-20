@@ -70,10 +70,10 @@
 | `/smp3 rewards reload` | 重载进度与余额奖励；`smp.rewards.admin`。 |
 | `/smp3 shop <player>` / `shop reload` | 为在线玩家打开商店 / 重载；前者需 OP 2，后者支持 `smp.shop.admin`。 |
 | `/smp3 info` / `info edit [id]` / `info reload` | 阅读 / 新建或编辑/删除 / 重载公告；编辑、重载需 `smp.notice.admin`。 |
-| `/smp3 gacha ...` | 抽奖记录及管理，见 [Gacha](#)。 |
+| `/smp3 gacha ...` | 抽奖记录及管理，见 [抽奖](抽奖)。 |
 | `/smp3 perf ...` | 性能热点、自动清理与重载；`smp.watchdog.admin`。 |
 | `/smp3 hud` | 调整自己的 HUD，无管理权限要求。 |
 
-管理节点均允许控制台及 OP 2；抽奖外部命令配置与核对另需 OP 4 或 `smp.gacha.command`，见 [Gacha](#)。
+管理节点均允许控制台及 OP 2；抽奖外部命令配置与核对另需 OP 4 或 `smp.gacha.command`，见 [抽奖](抽奖)。
 
 `smp.shop.advanced` 是高级交易额度资格，独立于管理权限。
