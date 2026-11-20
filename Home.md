@@ -10,25 +10,25 @@
 
 - [Home (Current)](#)：按键绑定、配置文件、CLI 总览；
 
-- [Server Common](Server-Common)：SMP3 通用配置；
+- [SMP3 通用配置](通用配置)；
 
-- [DailyQuests](#)：每日任务；
+- [每日任务](每日任务)；
 
-- [Sign](#)：每日签到；
+- [每日签到](每日签到)；
 
-- [Milestones Rewards](#)：进度与余额奖励；
+- [进度与余额奖励](进度与余额奖励)；
 
-- [Stores](#)：商店；
+- [商店](商店)；
 
-- [Server Notices](#)：服务器公告；
+- [服务器公告](公告)；
 
-- [Gacha](#)：抽奖；
+- [Gacha 抽奖](抽奖)；
 
-- [Perf Probes](#)：性能探针与资源清理；
+- [性能探针与资源清理](性能探针与清理)；
 
-- [Client HUD](#)：客户端 HUD；
+- [Client HUD](客户端-HUD)；
 
-- [Custom Items](#)：自定义物品与数据包；
+- [自定义物品与数据包](自定义物品)；
 
 ## 按键绑定
 
