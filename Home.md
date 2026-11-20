@@ -10,7 +10,7 @@
 
 - [Home (Current)](#)：按键绑定、配置文件、CLI 总览；
 
-- [Server Common](#)：SMP3 通用配置；
+- [Server Common](Server-Common)：SMP3 通用配置；
 
 - [DailyQuests](#)：每日任务；
 
