@@ -59,21 +59,28 @@
 
 ## 命令与权限概览
 
+
 下表以 `/smp3` 为统一前缀。`<...>` 是必填参数，`[...]` 是可选参数；玩家目标通常要求在线，具体命令见各模块。
+
+界面统一从 `/smp3 menu` 进入，需要客户端与服务端安装同一版本的 SMP3 Core。
+
+> 3.0.6 及以后：`sign`、`shop`、`info` 和 `dailyquest` 的无参数形式不打开界面；`dailyquests`、`dailyrequest` 别名已移除。
 
 | 命令 | 用途与权限 |
 | --- | --- |
-| `/smp3 dailyquest`（或 `dailyquests`） | 打开自己的任务界面。 |
+| `/smp3 menu` | 打开菜单，查看公告、签到、每日任务、商店和称号。 |
 | `/smp3 dailyquest <player> reset [slot]` | 重置原任务状态，包括已完成/已领奖状态；`smp.dailyquest.reset`。 |
 | `/smp3 dailyquest <player> reroll [slot]` | 抽取新任务；同上。 |
-| `/smp3 sign` / `sign reload` | 打开签到 / 重载奖励；重载需 `smp.sign.admin`。 |
+| `/smp3 sign reload` | 重载签到奖励；需 `smp.sign.admin`。 |
 | `/smp3 rewards reload` | 重载进度与余额奖励；`smp.rewards.admin`。 |
-| `/smp3 shop <player>` / `shop reload` | 为在线玩家打开商店 / 重载；前者需 OP 2，后者支持 `smp.shop.admin`。 |
-| `/smp3 info` / `info edit [id]` / `info reload` | 阅读 / 新建或编辑/删除 / 重载公告；编辑、重载需 `smp.notice.admin`。 |
+| `/smp3 shop reload` | 重载商店配置；需 `smp.shop.admin`。 |
+| `/smp3 info edit [id]` / `info reload` | 新建、编辑或删除公告 / 重载公告；需 `smp.notice.admin`。 |
 | `/smp3 gacha ...` | 抽奖记录及管理，见 [抽奖](抽奖)。 |
 | `/smp3 perf ...` | 性能热点、自动清理与重载；`smp.watchdog.admin`。 |
 | `/smp3 hud` | 调整自己的 HUD，无管理权限要求。 |
 
-管理节点均允许控制台及 OP 2；抽奖外部命令配置与核对另需 OP 4 或 `smp.gacha.command`，见 [抽奖](抽奖)。
+以上管理命令也允许控制台和 OP 2 使用；抽奖外部命令配置与核对另需 OP 4 或 `smp.gacha.command`，见 [抽奖](抽奖)。
 
 `smp.shop.advanced` 是高级交易额度资格，独立于管理权限。
+
+打开图形界面需要玩家身份。
