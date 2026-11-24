@@ -30,6 +30,12 @@
 
 - [自定义物品与数据包](自定义物品)；
 
+## 功能概述
+
+提供商店、每日签到、每日任务、抽奖、通宝/咖啡印章经济以及性能相关工具。
+
+自定制 UI，支持 fuji 货币经济并允许配置 fuji 家园。支持玩家右键叠坐、shift 站起。
+
 ## 按键绑定
 
 参见 [Client HUD](客户端-HUD)；
@@ -68,7 +74,7 @@
 
 | 命令 | 用途与权限 |
 | --- | --- |
-| `/smp3 menu` | 打开菜单，查看公告、签到、每日任务、商店和称号。 |
+| `/smp3 menu` | 打开菜单，查看公告、签到、每日任务、商店、称号和家园 (home)。 |
 | `/smp3 dailyquest <player> reset [slot]` | 重置原任务状态，包括已完成/已领奖状态；`smp.dailyquest.reset`。 |
 | `/smp3 dailyquest <player> reroll [slot]` | 抽取新任务；同上。 |
 | `/smp3 sign reload` | 重载签到奖励；需 `smp.sign.admin`。 |
