@@ -81,6 +81,8 @@
 | `/smp3 menu` | 打开菜单，查看公告、签到、每日任务、商店、称号和家园 (home)。 |
 | `/smp3 dailyquest <player> reset [slot]` | 重置原任务状态，包括已完成/已领奖状态；`smp.dailyquest.reset`。 |
 | `/smp3 dailyquest <player> reroll [slot]` | 抽取新任务；同上。 |
+| `/smp3 dailyquest <player> complete <slot>` | 强制完成指定任务并正常结算奖励；`smp.dailyquest.complete`。 |
+| `/smp3 dailyquest <player> info` | 查看成长分数与简要任务信息；`smp.dailyquest.info`。 |
 | `/smp3 sign reload` | 重载签到奖励；需 `smp.sign.admin`。 |
 | `/smp3 rewards reload` | 重载进度与余额奖励；`smp.rewards.admin`。 |
 | `/smp3 shop reload` | 重载商店配置；需 `smp.shop.admin`。 |
